@@ -21,9 +21,9 @@
 // ==================== KONFIGURASI PENGGUNA ====================
 #define USE_HTTP true
 
-const char* WIFI_SSID  = "NAMA_WIFI_POS_JAGA";
-const char* WIFI_PASS  = "PASSWORD_WIFI_POS_JAGA";
-const char* SERVER_URL = "http://192.168.1.100:8000/api/telemetry";
+const char* WIFI_SSID  = "Vesco";
+const char* WIFI_PASS  = "Petrigwtuh";
+const char* SERVER_URL = "http://192.168.1.7:8000/api/telemetry";
 
 // Ganti dengan MAC Address Node 1 (ESP32 #1) jika ingin unicast,
 // atau biarkan broadcast {0xFF, 0xFF, 0xFF, 0xFF, 0xFF, 0xFF} saat uji awal.
