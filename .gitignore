@@ -1,0 +1,35 @@
+# Python Virtual Environment & Cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+
+# Database & Storage artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/sentinel.db
+storage/snapshots/*
+backend/storage/snapshots/*
+!backend/storage/snapshots/.gitkeep
+
+# Vision weights
+*.pt
+*.onnx
+vision/weights/*
+!vision/weights/.gitkeep
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
